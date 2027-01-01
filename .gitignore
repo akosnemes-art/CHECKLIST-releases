@@ -1,0 +1,41 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.agents/
+.aws/
+.codex/
+.idea/
+*.iml
+build/
+dist/
+android/.gradle/
+android/local.properties
+CHECKLIST log*.txt
+Checklist App
+Le-Petit-Prince-sq-*.jpg
+# Widget Preview related
+.widget_preview/
+
+# Developer credentials, private data and release artefacts
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.symbols
+*.apk
+*.aab
+*.log
+*.checklist
+*.pyc
+__pycache__/
+android/.kotlin/
+android/key.properties
+android/app/build/
+android/build/

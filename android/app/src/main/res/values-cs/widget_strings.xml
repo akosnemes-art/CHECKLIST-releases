@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_label">CHECKLIST · Kalendář</string>
+    <string name="widget_previous">Předchozí měsíc</string>
+    <string name="widget_next">Další měsíc</string>
+</resources>

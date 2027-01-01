@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_label">CHECKLIST · Calendar</string>
+    <string name="widget_previous">Previous month</string>
+    <string name="widget_next">Next month</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_label">CHECKLIST · Naptár</string>
+    <string name="widget_previous">Előző hónap</string>
+    <string name="widget_next">Következő hónap</string>
+</resources>
